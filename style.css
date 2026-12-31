@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+:root{--gold:#f6d58a;--pink:#d96e91;--ink:#17131a}
+html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
+body{min-height:100svh;background:radial-gradient(ellipse at 50% 20%,#22203a 0,#0b0b18 48%,#05050b 100%);color:#fff;overflow-x:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:24px 16px}
+.screen{display:none;width:min(100%,650px);text-align:center;animation:rise .75s ease both}
+.screen.active{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.eyebrow,.celebration-label,.letter-top{letter-spacing:.22em;font:600 10px/1.5 Arial,sans-serif;color:#e7c98d}
+h1{font-size:clamp(34px,9vw,64px);line-height:1.08;font-weight:500;margin:22px 0 14px}
+h1 span{color:var(--gold);font-style:italic}
+.muted,.celebration-sub{color:#c7c3d0;font:14px/1.7 Arial,sans-serif}
+.code-form{display:grid;gap:12px;width:min(100%,350px);margin:28px auto 0}
+input{width:100%;padding:16px 18px;border:1px solid #71627a;border-radius:12px;background:#ffffff10;color:white;text-align:center;font-size:16px;outline:none}
+input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #f6d58a20}
+button{border:0;border-radius:12px;padding:15px 20px;font-size:14px;font-weight:700;cursor:pointer;transition:transform .2s,filter .2s}
+button:active{transform:scale(.98)}
+.gold-button{background:linear-gradient(110deg,#b8873c,#f8df9e,#c18a40);color:#1b1420}
+.pink-button{background:linear-gradient(110deg,#b94f78,#f3a8bd);color:#28121c}
+.error{min-height:20px;color:#ff9da9;font:13px Arial,sans-serif}
+.tiny{margin-top:48px;color:#777487;font:11px Arial,sans-serif;letter-spacing:.1em}
+.word-stage{min-height:190px;display:grid;place-items:center;margin:24px 0}
+.word{font-size:clamp(46px,13vw,90px);font-weight:bold;letter-spacing:.04em;color:#ffe3a0;text-shadow:0 0 8px #fff,0 0 24px #ffc45b,0 0 55px #ff7c36;animation:wordIn 1s cubic-bezier(.16,.8,.25,1) both}
+@keyframes wordIn{from{opacity:0;transform:scale(.55) translateY(18px);filter:blur(8px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+.celebration-sub{margin:0 auto 24px}
+.unlock-title{font-size:clamp(28px,7vw,42px);font-weight:500;color:#ffe2e8}
+.text-button{margin-top:14px;background:transparent;color:#ddd;font-weight:400}
+#letterScreen{background:#171321cc;border:1px solid #ffffff20;border-radius:20px;padding:28px 18px;max-width:480px}
+.letter-wrap{position:relative;padding:14px 4px}
+.letter{position:relative;background:#fff8e9;color:var(--ink);padding:30px 22px 24px;border-radius:5px;box-shadow:0 18px 55px #0008;transform:rotate(-.5deg);text-align:left;border:1px solid #eadcc5}
+.letter:before{content:"";position:absolute;inset:8px;border:1px solid #eadcc5;pointer-events:none}
+.letter-top{text-align:center;color:#bd7890;position:relative}
+.letter h2{font-size:29px;font-weight:500;margin:24px 0 12px}
+#wishText{white-space:pre-line;font-size:17px;line-height:1.75;color:#50414a;position:relative}
+.flower{position:absolute;z-index:2;color:#d77f9b;text-shadow:0 2px 5px #fff;font-size:38px}
+.flower-one{top:-2px;left:-2px;transform:rotate(-18deg)}
+.flower-two{right:-2px;bottom:-4px;transform:rotate(15deg)}
+.photo-gallery{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0}
+.photo-gallery img{width:min(42%,145px);aspect-ratio:1/1.12;object-fit:cover;padding:6px 6px 18px;background:white;box-shadow:0 3px 12px #4a354022;transform:rotate(-2deg)}
+.photo-gallery img:nth-child(even){transform:rotate(3deg)}
+.signoff{font-style:italic;color:#8a5268;margin-top:22px;position:relative}
+.signoff span{font-weight:bold}
+.letter-date{text-align:center;color:#bd7890;font:10px Arial,sans-serif;letter-spacing:.2em;margin-top:24px}
+.replay-button{margin-top:22px}
+.dark-eyebrow{color:#f0b5c5}
+@media(min-width:600px){.letter{padding:42px 42px 32px}#letterScreen{padding:36px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+#surpriseOpen[hidden]{display:none}#surpriseOpen.show{display:inline-block;animation:rise .8s ease both}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080812">
+  <title>New Year 2027 • A Little Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <main>
+    <section id="welcome" class="screen active">
+      <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+      <h1>Some moments deserve<br><span>their own little magic.</span></h1>
+      <p class="muted">Enter the secret code to begin.</p>
+      <form id="mainCodeForm" class="code-form">
+        <input id="mainCode" type="password" placeholder="Enter first secret code" autocomplete="off" required>
+        <button class="gold-button" type="submit">Unlock the magic</button>
+      </form>
+      <p id="mainError" class="error" aria-live="polite"></p>
+      <div class="tiny">Made with a little sparkle ✦</div>
+    </section>
+
+    <section id="celebration" class="screen">
+      <div class="celebration-label">A NEW CHAPTER BEGINS</div>
+      <div id="wordStage" class="word-stage" aria-live="polite"></div>
+      <p class="celebration-sub">Wishing you a year full of beautiful moments.</p>
+      <button id="surpriseOpen" class="pink-button" type="button" hidden>🎁 Surprise Wish</button>
+    </section>
+
+    <section id="letterScreen" class="screen">
+      <div class="eyebrow dark-eyebrow">ONE MORE LITTLE SECRET</div>
+      <h2 class="unlock-title">Your surprise is waiting…</h2>
+      <form id="wishCodeForm" class="code-form">
+        <input id="wishCode" type="password" placeholder="Enter second secret code" autocomplete="off" required>
+        <button class="pink-button" type="submit">Open my surprise</button>
+      </form>
+      <p id="wishError" class="error" aria-live="polite"></p>
+      <button class="text-button" id="backToCelebration" type="button">← Back</button>
+    </section>
+
+    <section id="wishScreen" class="screen">
+      <div class="letter-wrap">
+        <div class="flower flower-one">✿</div><div class="flower flower-two">❀</div>
+        <div class="letter">
+          <div class="letter-top">A LITTLE NOTE FOR YOU</div>
+          <h2 id="wishHeading">Dear you,</h2>
+          <p id="wishText"></p>
+          <div id="photoGallery" class="photo-gallery"></div>
+          <p class="signoff">With warm wishes, <span id="senderName">Someone who cares</span> ♡</p>
+          <div class="letter-date">NEW YEAR 2027</div>
+        </div>
+      </div>
+      <button id="replay" class="pink-button replay-button" type="button">Replay the fireworks ✨</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
